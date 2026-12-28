@@ -21,3 +21,6 @@ Läuft komplett lokal und braucht keine Zusatzpakete.
 ## Für Automationen
 `event.frist_<bereich>_meldung` mit `frist_bald`, `frist_faellig` und `frist_ueberfaellig` (danach jede Woche).
 Dabei stehen `bereich`, `frist`, `faellig`, `tage`, `faellig_km`, `rest_km` und `knopf` (der Knopf zum Abhaken).
+
+## Lizenz
+MIT, siehe `LICENSE`.
