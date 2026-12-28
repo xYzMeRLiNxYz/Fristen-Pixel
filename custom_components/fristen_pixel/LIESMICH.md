@@ -1,4 +1,4 @@
-# Fristen Pixel 1.0.0
+# Fristen Pixel 1.1.0
 
 Erinnert an alles mit Ablaufdatum: TÜV, Service, Reifen, Verträge, Garantien, Rauchmelder. Nach Datum, nach Kilometern oder nach beidem.
 Läuft komplett lokal und braucht keine Zusatzpakete.
@@ -21,3 +21,6 @@ Läuft komplett lokal und braucht keine Zusatzpakete.
 ## Für Automationen
 `event.frist_<bereich>_meldung` mit `frist_bald`, `frist_faellig` und `frist_ueberfaellig` (danach jede Woche).
 Dabei stehen `bereich`, `frist`, `faellig`, `tage`, `faellig_km`, `rest_km` und `knopf` (der Knopf zum Abhaken).
+
+## Fehlersuche
+Bei der Integration unter ⋮ „Diagnose herunterladen“. Drin stehen Einstellungen, Kilometer und Stand, aber keine eigenen Namen.
