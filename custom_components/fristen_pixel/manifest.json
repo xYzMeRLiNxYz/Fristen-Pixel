@@ -1,0 +1,15 @@
+{
+  "domain": "fristen_pixel",
+  "name": "Fristen Pixel",
+  "codeowners": [
+    "@xYzMeRLiNxYz"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/xYzMeRLiNxYz/Fristen-Pixel",
+  "integration_type": "hub",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/xYzMeRLiNxYz/Fristen-Pixel/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

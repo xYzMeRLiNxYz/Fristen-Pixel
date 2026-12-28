@@ -1,0 +1,215 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fristen Pixel",
+        "description": "Danach kommen erst die Bereiche und dann die Fristen dazu.",
+        "data": {
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      },
+      "reconfigure": {
+        "title": "Allgemeines",
+        "data": {
+          "melden_ab": "Melden ab"
+        },
+        "data_description": {
+          "melden_ab": "Vor dieser Uhrzeit und nach 21 Uhr bleibt es ruhig."
+        }
+      }
+    },
+    "abort": {
+      "reconfigure_successful": "Gespeichert.",
+      "single_instance_allowed": "Fristen Pixel ist schon eingerichtet. Weiteres kommt dort über „Bereich hinzufügen“ und „Frist hinzufügen“ dazu."
+    }
+  },
+  "config_subentries": {
+    "bereich": {
+      "entry_type": "Bereich",
+      "initiate_flow": {
+        "user": "Bereich hinzufügen",
+        "reconfigure": "Bereich ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Bereich hinzufügen",
+          "data": {
+            "name": "Name",
+            "art": "Art",
+            "km_sensor": "Kilometerstand kommt von",
+            "km_stand": "Kilometerstand jetzt"
+          },
+          "data_description": {
+            "name": "Zum Beispiel ein Fahrzeug, die Wohnung oder „Verträge“.",
+            "km_sensor": "Freiwillig. Ohne Sensor trägst du den Stand bei Auto und Motorrad selbst ein.",
+            "km_stand": "Nur ohne Sensor nötig."
+          }
+        },
+        "reconfigure": {
+          "title": "Bereich ändern",
+          "data": {
+            "name": "Name",
+            "art": "Art",
+            "km_sensor": "Kilometerstand kommt von",
+            "km_stand": "Kilometerstand jetzt"
+          },
+          "data_description": {
+            "name": "Zum Beispiel ein Fahrzeug, die Wohnung oder „Verträge“.",
+            "km_sensor": "Freiwillig. Ohne Sensor trägst du den Stand bei Auto und Motorrad selbst ein.",
+            "km_stand": "Nur ohne Sensor nötig."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "zukunft": "Das liegt in der Zukunft.",
+        "kein_km": "Dieser Bereich hat keinen Kilometerstand.",
+        "leer": "Bitte ein Datum, Kilometer oder einen Abstand eintragen."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert."
+      }
+    },
+    "frist": {
+      "entry_type": "Frist",
+      "initiate_flow": {
+        "user": "Frist hinzufügen",
+        "reconfigure": "Frist ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Frist hinzufügen",
+          "data": {
+            "bereich": "Gehört zu",
+            "was": "Was?",
+            "faellig": "Fällig am",
+            "faellig_km": "Fällig bei",
+            "abstand": "Danach wieder nach",
+            "zeitraum": "Zeitraum",
+            "abstand_km": "Danach wieder nach so vielen Kilometern",
+            "monatsende": "Gilt bis zum Monatsende",
+            "zuletzt": "Zuletzt gemacht am",
+            "zuletzt_km": "Zuletzt gemacht bei",
+            "vorher_tage": "Vorher Bescheid sagen",
+            "vorher_km": "Vorher Bescheid sagen (Kilometer)"
+          },
+          "data_description": {
+            "was": "Aussuchen oder etwas Eigenes eintippen.",
+            "faellig": "Steht das Datum fest, reicht das. Sonst wird es aus „Zuletzt gemacht“ und dem Abstand berechnet.",
+            "faellig_km": "Was zuerst erreicht ist, Datum oder Kilometer, zählt.",
+            "abstand": "Leer oder 0 lassen, wenn die Frist einmalig ist. Bitte nach Serviceheft oder Vertrag, hier ist nichts vorgegeben.",
+            "monatsende": "Zum Beispiel beim TÜV: Die Plakette gilt bis zum Ende des Monats."
+          }
+        },
+        "reconfigure": {
+          "title": "Frist ändern",
+          "data": {
+            "bereich": "Gehört zu",
+            "was": "Was?",
+            "faellig": "Fällig am",
+            "faellig_km": "Fällig bei",
+            "abstand": "Danach wieder nach",
+            "zeitraum": "Zeitraum",
+            "abstand_km": "Danach wieder nach so vielen Kilometern",
+            "monatsende": "Gilt bis zum Monatsende",
+            "zuletzt": "Zuletzt gemacht am",
+            "zuletzt_km": "Zuletzt gemacht bei",
+            "vorher_tage": "Vorher Bescheid sagen",
+            "vorher_km": "Vorher Bescheid sagen (Kilometer)"
+          },
+          "data_description": {
+            "was": "Aussuchen oder etwas Eigenes eintippen.",
+            "faellig": "Steht das Datum fest, reicht das. Sonst wird es aus „Zuletzt gemacht“ und dem Abstand berechnet.",
+            "faellig_km": "Was zuerst erreicht ist, Datum oder Kilometer, zählt.",
+            "abstand": "Leer oder 0 lassen, wenn die Frist einmalig ist. Bitte nach Serviceheft oder Vertrag, hier ist nichts vorgegeben.",
+            "monatsende": "Zum Beispiel beim TÜV: Die Plakette gilt bis zum Ende des Monats."
+          }
+        }
+      },
+      "error": {
+        "name": "Bitte etwas eintragen.",
+        "zukunft": "Das liegt in der Zukunft.",
+        "kein_km": "Dieser Bereich hat keinen Kilometerstand.",
+        "leer": "Bitte ein Datum, Kilometer oder einen Abstand eintragen."
+      },
+      "abort": {
+        "reconfigure_successful": "Gespeichert.",
+        "kein_bereich": "Leg zuerst einen Bereich an, danach kommen die Fristen."
+      }
+    }
+  },
+  "selector": {
+    "art": {
+      "options": {
+        "auto": "Auto",
+        "motorrad": "Motorrad",
+        "haushalt": "Haushalt",
+        "dokumente": "Verträge und Dokumente",
+        "sonstiges": "Sonstiges"
+      }
+    },
+    "zeitraum": {
+      "options": {
+        "tage": "Tage",
+        "wochen": "Wochen",
+        "monate": "Monate",
+        "jahre": "Jahre"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "gut": "Alles gut",
+          "bald": "Bald etwas zu tun",
+          "faellig": "Etwas ist fällig"
+        }
+      },
+      "faellig": {
+        "name": "{frist} fällig"
+      },
+      "rest_km": {
+        "name": "{frist} noch"
+      }
+    },
+    "button": {
+      "erledigt": {
+        "name": "{frist} erledigt"
+      }
+    },
+    "date": {
+      "zuletzt": {
+        "name": "{frist} zuletzt"
+      }
+    },
+    "number": {
+      "km": {
+        "name": "Kilometerstand"
+      }
+    },
+    "event": {
+      "meldung": {
+        "name": "Meldung",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "frist_bald": "Bald fällig",
+              "frist_faellig": "Fällig",
+              "frist_ueberfaellig": "Überfällig"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "zukunft": {
+      "message": "Das Datum liegt in der Zukunft."
+    }
+  }
+}
